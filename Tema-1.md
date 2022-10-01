@@ -1,0 +1,4 @@
+# Tema 1
+
+## Orígenes de MDD
+Nuevo paradigma de desarrollo de software, pero con sus principios fundamentales reformulados y asociados a modelos pre-existentes. Basado en la Ingeniería de Software basada en modelos, pero enriquecida por el agregado de _Transformación Automáticas entre Modelos_. Esta Transformación Automática es definida en el libro “A Discipline of Programming” define al refinamiento como un _proceso de desarrollar un diseño o implementación más detallado a partir de una especificación abstracta a través de una secuencia de pasos matemáticamente justificados_ el cual _mantiene la corrección con respecto a la especificación original._
